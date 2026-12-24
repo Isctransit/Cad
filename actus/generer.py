@@ -52,11 +52,16 @@ lignes = "".join(f'''<li class="fret"><div class="f-t"><h3>{e(f["trajet"])}</h3>
 <dl><div><dt>20 pieds</dt><dd>{usd(f["v20"])}</dd></div><div><dt>40 pieds</dt><dd>{usd(f["v40"])}</dd></div></dl>
 <div class="f-h"><b>{pct(f["pct"])}</b><span>{e(f["hausse"])}, au {e(f["date"])}</span></div></li>''' for f in frets)
 autres = "".join(f'<li class="{e(a["etat"])}"><h3>{e(a["zone"])}</h3><p>{e(a["texte"])} {refs(a["sources"])}</p></li>' for a in D["autres"])
+portrefs = refs(D["ports"]["sources"])
 comp = "".join(f'<li><span class="qui">{e(c["nom"])}</span><h3>{e(c["titre"])}</h3><p>{e(c["texte"])} {refs(c["sources"])}</p></li>' for c in D["compagnies"])
 L = D["legislation"]
 mes = "".join(f'<li><b>{e(m["valeur"])}</b><span>{e(m["texte"])} {refs(m["sources"])}</span></li>' for m in L["mesures"])
 note = f'<p class="petit">{e(L["note"])} {refs(L.get("note_sources", []))}</p>' if L.get("note") else ""
-ports = "".join(f'<li><h3>{e(p["titre"])}</h3><p>{e(p["texte"])} {refs(p["sources"])}</p></li>' for p in D["ports"])
+P = D["ports"]
+def nb(n): return f"{n:,}".replace(",", "\u202f")
+rang = "".join(f'''<li><h3>{e(x["port"])}</h3><dl class="jour"><div><dt>À quai</dt><dd>{x["quai"]}</dd></div><div><dt>Attendus</dt><dd>{x["attendus"]}</dd></div></dl>
+<dl class="stat"><div><dt>Marchandises débarquées</dt><dd>{nb(x["tonnes"])} t</dd></div><div><dt>Conteneurs débarqués</dt><dd>{nb(x["evp"])} EVP</dd></div><div><dt>Évolution du trafic conteneurs</dt><dd>{e(x["evolution"])}</dd></div><div><dt>Escales de navires</dt><dd>{nb(x["navires"])}</dd></div></dl></li>''' for x in P["tableau"])
+ports = "".join(f'<li><h3>{e(p["titre"])}</h3><p>{e(p["texte"])} {refs(p["sources"])}</p></li>' for p in D["stam"])
 src = "".join(f'<li><a href="{e(S[k]["url"])}" target="_blank" rel="noopener">{e(S[k]["nom"])}</a></li>' for k in ordre)
 
 page = f'''<!DOCTYPE html>
@@ -74,7 +79,7 @@ page = f'''<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="assets/css/actualites.css?v=2" />
+<link rel="stylesheet" href="assets/css/actualites.css?v=3" />
 </head>
 <body>
 <header><div class="wrap head"><a class="brand" href="index.html"><img src="assets/img/logo-isc.jpg" alt="" /><span>International Shipping Company</span></a><a class="retour" href="index.html">Retour au site</a></div></header>
@@ -84,9 +89,10 @@ page = f'''<!DOCTYPE html>
 <section><h2>Hausses du fret, de la plus forte à la plus faible</h2><ol class="frets">{lignes}</ol>
 <p class="petit">Tarifs publics « FAK » en dollars, hors surcharges et frais locaux éventuels. « Afrique du Nord » : tarif régional de la compagnie, à confirmer pour Radès.</p>
 <ul class="zones">{autres}</ul></section>
+<section><h2>Situation des ports</h2><p>Navires au {e(P["releve"])}, débarquements du {e(P["periode"])}. {portrefs}</p><ul class="quais">{rang}</ul><p class="petit">{e(P["note"])}</p></section>
 <section><h2>Compagnies maritimes</h2><ul class="cartes">{comp}</ul></section>
 <div class="deux"><section><h2>Législation douanière</h2><p>{e(L["intro"])}</p><ul class="mesures">{mes}</ul>{note}</section>
-<section><h2>Ports tunisiens</h2><ul class="ports">{ports}</ul></section></div>
+<section><h2>STAM</h2><ul class="ports">{ports}</ul></section></div>
 <section class="devis"><div><h2>Une expédition en préparation ?</h2><p>Recevez une cotation à jour avant la prochaine hausse.</p></div><a href="index.html#contact">Demander un devis</a></section>
 <section class="sources"><h2>Sources</h2><ol>{src}</ol><p class="petit">Informations publiques données à titre indicatif. Elles ne valent ni cotation ni avis juridique : seuls font foi l’offre écrite de la compagnie et le texte publié au JORT.</p></section>
 </main>
@@ -110,9 +116,10 @@ mail = f'''<div style="background:#e9f1f9;padding:20px 10px;"><table role="prese
 <h1 style="{F}font-size:22px;line-height:1.3;color:#15407a;margin:18px 0 10px;">{e(u["titre"])}</h1>{p(e(u["texte"]))}{p("<b>À retenir.</b> " + e(u["conseil"]))}
 {h("Hausses du fret")}<table width="100%" cellpadding="0" cellspacing="0"><tr><th style="{th}text-align:left;">Trajet</th><th style="{th}">20 pieds</th><th style="{th}">40 pieds</th><th style="{th}">Hausse</th></tr>{tf}</table>
 <div style="height:14px;"></div>{"".join(p(f"<b>{e(a['zone'])}.</b> {e(a['texte'])}") for a in D["autres"] if a["etat"] == "hausse")}
+{h("Situation des ports")}{p("Navires au " + e(P["releve"]) + ", débarquements du " + e(P["periode"]) + ".")}<table width="100%" cellpadding="0" cellspacing="0"><tr><th style="{th}text-align:left;">Port</th><th style="{th}">À quai</th><th style="{th}">Attendus</th><th style="{th}">Tonnes</th><th style="{th}">EVP</th></tr>{"".join(f'<tr><td style="{td}"><b>{e(x["port"])}</b></td>' + "".join(f'<td style="{td}text-align:right;white-space:nowrap;">{nb(x[k])}</td>' for k in ("quai", "attendus", "tonnes", "evp")) + "</tr>" for x in P["tableau"])}</table><div style="height:14px;"></div>{p(e(P["note"]))}
 {h("Compagnies maritimes")}{"".join(p(f"<b>{e(c['nom'])} : {e(c['titre'][0].lower() + c['titre'][1:] if not c['titre'].startswith(('Bizerte', 'Radès', 'Tunis')) else c['titre'])}.</b> {e(c['texte'])}") for c in D["compagnies"])}
 {h("Législation douanière")}{p(e(L["intro"]))}{"".join(p(f"<b>{e(m['valeur'])}</b> : {e(m['texte'][0].lower() + m['texte'][1:])}") for m in L["mesures"])}
-{h("Ports tunisiens")}{"".join(p(f"<b>{e(x['titre'])}.</b> {e(x['texte'])}") for x in D["ports"])}
+{h("STAM")}{"".join(p(f"<b>{e(x['titre'])}.</b> {e(x['texte'])}") for x in D["stam"])}
 <p style="margin:26px 0 8px;"><a href="{URL}" style="{F}background:#b0832e;color:#ffffff;font-size:16px;font-weight:bold;text-decoration:none;padding:14px 24px;display:inline-block;">Lire la page complète et les sources</a></p>
 {p("Pour une cotation à jour, il suffit de répondre à ce message.")}{p("Reguigui Mokhtar<br>International Shipping Company")}
 </td></tr><tr><td style="{F}font-size:12px;line-height:1.5;color:#5a6780;padding:16px 24px;border-top:1px solid #d9e3ef;">Tarifs publics donnés à titre indicatif, hors surcharges et frais locaux éventuels.<br>24 Rue Daghbagi, 1000 Tunis. Pour ne plus recevoir ces nouvelles, répondez « STOP ».</td></tr></table></div>'''

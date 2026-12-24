@@ -95,7 +95,7 @@
     {
       "zone": "Turquie",
       "etat": "ligne",
-      "texte": "Pas de hausse publiée trouvée. Nouvelle escale à Bizerte : voir Compagnies.",
+      "texte": "Pas de hausse publiée trouvée. Changement d’escale chez Medkon : voir Compagnies.",
       "sources": []
     },
     {
@@ -122,10 +122,11 @@
     },
     {
       "nom": "Medkon (Turquie)",
-      "titre": "Bizerte remplace Radès",
-      "texte": "Sa ligne Turquie–Afrique du Nord touche désormais Bizerte au lieu de Radès : Istanbul, Izmit, Aliaga, Bizerte, Alger. Un départ tous les 16 jours.",
+      "titre": "Bizerte ajoutée, à la place de Radès",
+      "texte": "Selon la presse spécialisée, sa ligne Turquie–Afrique du Nord passe désormais par Bizerte au lieu de Radès, tous les 16 jours : Istanbul, Izmit, Aliaga, Bizerte, Alger. Le « Medkon Luna » est toutefois à quai à Radès ce 24 décembre : confirmez le port avant de réserver.",
       "sources": [
-        "medkon"
+        "medkon",
+        "ommp-navires"
       ]
     },
     {
@@ -184,15 +185,45 @@
       "lf-analyse"
     ]
   },
-  "ports": [
-    {
-      "titre": "Radès : deux nouvelles grues",
-      "texte": "La STAM a reçu le 18 novembre deux grues mobiles Konecranes, destinées à accélérer la manutention. Une troisième est prévue pour Sfax. Investissement total : environ 47 millions de dinars.",
-      "sources": [
-        "grues"
-      ]
-    }
-  ],
+  "ports": {
+    "releve": "24 décembre 2026 au matin",
+    "tableau": [
+      {
+        "port": "Radès",
+        "quai": 8,
+        "attendus": 11,
+        "tonnes": 2870130,
+        "evp": 91202,
+        "evolution": "+6 %",
+        "navires": 600
+      },
+      {
+        "port": "Bizerte",
+        "quai": 9,
+        "attendus": 3,
+        "tonnes": 2302650,
+        "evp": 2851,
+        "evolution": "+86 %",
+        "navires": 187
+      },
+      {
+        "port": "Sousse",
+        "quai": 6,
+        "attendus": 2,
+        "tonnes": 465323,
+        "evp": 17832,
+        "evolution": "+20 %",
+        "navires": 300
+      }
+    ],
+    "periode": "1er semestre 2026",
+    "note": "L’OMMP ne publie ni le nombre de navires en rade ni les délais d’attente : demandez-nous la situation de votre navire. À Bizerte, trois des navires à quai y stationnent depuis plus de six mois.",
+    "sources": [
+      "ommp-navires",
+      "ommp-stats",
+      "evp"
+    ]
+  },
   "sources": {
     "msc-janv": {
       "nom": "Container News, MSC janvier 2027",
@@ -261,6 +292,38 @@
     "ctn": {
       "nom": "allAfrica, bilan 2026 de la CTN",
       "url": "https://fr.allafrica.com/stories/202612150398.html"
+    },
+    "ommp-navires": {
+      "nom": "OMMP, trafic des navires",
+      "url": "https://www.ommp.nat.tn/trafic-des-navires/"
+    },
+    "ommp-stats": {
+      "nom": "OMMP, statistiques import-export",
+      "url": "https://www.ommp.nat.tn/import-export/"
+    },
+    "evp": {
+      "nom": "Osus Logistics, conteneurs par port",
+      "url": "https://osuslogistics.com/tunisias-container-volumes-rise-by-9-in-first-half-of-2026/"
+    },
+    "stam": {
+      "nom": "La Presse, trafic et part de la STAM",
+      "url": "https://www.lapresse.tn/2026/10/11/port-de-rades-trafic-portuaire-en-hausse-trois-nouvelles-grues-attendues-fin-2026/"
     }
-  }
+  },
+  "stam": [
+    {
+      "titre": "Deux nouvelles grues à Radès",
+      "texte": "La STAM a reçu le 18 novembre deux grues mobiles Konecranes, destinées à accélérer la manutention et à réduire l’attente des navires. Une troisième est prévue pour Sfax. Investissement total : environ 47 millions de dinars.",
+      "sources": [
+        "grues"
+      ]
+    },
+    {
+      "titre": "69 % des marchandises des ports",
+      "texte": "C’est la part du trafic des ports de commerce tunisiens manutentionnée par la STAM, qui exploite aussi le terminal à conteneurs de Radès.",
+      "sources": [
+        "stam"
+      ]
+    }
+  ]
 }

@@ -54,3 +54,13 @@ dt{font-size:.85rem;color:var(--t2)}dd{margin:0;font-size:1.3rem;font-weight:600
 footer{border-top:1px solid var(--line);padding:24px 0 34px;font-size:.92rem;color:var(--t2)}
 @media(min-width:760px){.une{grid-template-columns:1.35fr 1fr;gap:52px}.fret{grid-template-columns:1.6fr auto 1fr;gap:34px;align-items:center}.zones,.cartes,.sources ol{grid-template-columns:1fr 1fr}.deux{grid-template-columns:1.2fr 1fr;gap:60px}.devis{grid-template-columns:1fr auto;align-items:center}}
 @media print{body{background:#fff;color:#000}}
+.quais{display:grid;gap:28px 40px;margin-top:22px}
+.quais>li{border-top:2px solid var(--gold);padding-top:14px}
+.quais h3{font-size:1.2rem}
+.quais dl{margin:0}
+.jour{display:flex;gap:36px;margin:10px 0 12px!important}
+.jour dd{font-size:2rem;line-height:1.15}
+.stat div{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:8px 0;border-top:1px solid var(--line)}
+.stat dd{font-size:1rem}
+.ports{display:grid;gap:22px}
+@media(min-width:900px){.quais{grid-template-columns:repeat(3,1fr)}}

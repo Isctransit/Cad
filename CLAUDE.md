@@ -69,7 +69,8 @@ Claude le lit automatiquement au début de chaque session. Il doit être mis à 
   à partir de `actus/actualites.json` (ne jamais modifier `actualites.html` à la main). Lien dans les 2 menus de `index.html`.
   Demande de l'utilisateur : une seule page, uniquement ce qui touche la Tunisie ; 1) coûts du fret classés de la plus forte
   à la plus faible hausse (Extrême-Orient, Chine, Taïwan, Inde, Golfe, Espagne, France, Italie, Turquie, Afrique) ;
-  2) compagnies (**CTN en premier**, Maersk, MSC, CMA CGM, chinoises, turques) ; 3) législation ; ports. À chaque nouveauté,
+  2) compagnies (**CTN en premier**, Maersk, MSC, CMA CGM, chinoises, turques) ; 3) législation ; STAM et situation des ports de Radès, Bizerte et Sousse (navires à quai/attendus, débarquements).
+  OMMP : `trafic-des-navires/?id_port=` 7 Radès, 3 Bizerte, 4 Sousse (compter TOUTES les pages du tableau) et `import-export/`. À chaque nouveauté,
   l'ancien est effacé et réécrit. Chaque chiffre doit avoir une source réelle consultée ; sinon écrire « pas de hausse publiée trouvée ».
   E-mail : **brouillon Gmail uniquement**, à mokhtar.reguigui@gmail.com d'abord ; il sélectionnera les clients ISC et confirme chaque envoi.
 
