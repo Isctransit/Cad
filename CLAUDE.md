@@ -59,9 +59,11 @@ Claude le lit automatiquement au début de chaque session. Il doit être mis à 
 
 ### 2026-12-24
 - Vidéo de vœux 2027 (10 s) lancée en plein écran à l'ouverture de `index.html` :
-  `assets/js/voeux.js` + `assets/video/bonne-annee-2027.mp4` (et .jpg). Démarre sans son (règle des
-  navigateurs), boutons « Activer le son » / « Entrer sur le site », se ferme seule à la fin ;
-  pas rejouée au retour d'une page interne. Pour la retirer : enlever la ligne `voeux.js` de `index.html`.
+  `assets/js/voeux.js` + `assets/video/bonne-annee-2027.mp4` (et .jpg). Essaie d'abord avec la
+  musique ; si le navigateur bloque le son (règle iPhone/Android/Chrome), démarre muette et le premier toucher
+  n'importe où relance avec la musique. Bouton « Entrer sur le site », se ferme seule à la fin ;
+  pas rejouée au retour d'une page interne. Arrêt automatique après le 15 janvier 2027
+  (demande de l'utilisateur). Si on modifie le js/mp4, augmenter `?v=`. Pour la retirer : enlever la ligne `voeux.js` de `index.html`.
 
 ## Tâches en cours / à faire
 - Paiement par carte pour NGP — plan décidé (2026-11-19) :
