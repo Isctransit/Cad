@@ -108,7 +108,7 @@
       const body = ["Nom : " + v("name"), "Société : " + v("company"), "Email : " + v("email"), "Téléphone : " + v("phone"),
         "Service : " + v("service"), "Trajet : " + v("route"), "", v("message")].join("\n");
       window.location.href = "mailto:ops@isc-shipping.tn?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
-      status.textContent = "Votre messagerie s’ouvre avec la demande rédigée : il ne reste qu’à l’envoyer.";
+      status.textContent = "Merci. Si vous avez appuyé sur « Envoyer » dans votre messagerie, votre demande est bien partie : nous vous répondons sous 24 h ouvrées. Sinon, écrivez à ops@isc-shipping.tn ou appelez le +216 29 877 878.";
       status.classList.add("show", "ok");
     });
   }

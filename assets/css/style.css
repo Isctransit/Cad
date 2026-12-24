@@ -950,3 +950,9 @@ nav.main-nav a { white-space: nowrap; }
 .nav-wrap { gap: 20px; }
 @media (max-width: 1239px) { nav.main-nav { display: none; } .burger { display: flex; } }
 @media (min-width: 1240px) { .burger { display: none; } .nav-cta { padding-inline: 20px; } }
+
+/* Téléphones : aucune colonne ne dépasse l'écran, et pas de zoom automatique de l'iPhone dans les champs */
+.contact-form, .contact-form .form-grid, .contact-form .form-group, .form-grid > *, .contact-grid > *, .contact-info-card, .network-grid > *, .port-list { min-width: 0; }
+.contact-form input, .contact-form select, .contact-form textarea { width: 100%; max-width: 100%; }
+@media (max-width: 760px) { .form-group input, .form-group select, .form-group textarea, .tracking-box input { font-size: 16px; } }
+@media (max-width: 420px) { .contact-form, .contact-info-card { padding-inline: 20px; } .port-row { flex-wrap: wrap; } }
