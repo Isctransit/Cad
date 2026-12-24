@@ -1,0 +1,266 @@
+{
+  "edition": "2026-12-24",
+  "une": {
+    "titre": "Chine–Tunisie : le conteneur 40 pieds passe à 10 500 $ le 1er janvier",
+    "texte": "MSC relève encore ses tarifs depuis l’Extrême-Orient vers la Tunisie : +1 000 $ par 40 pieds et +500 $ par 20 pieds. C’est la troisième hausse en un mois. En cause : la forte demande avant le Nouvel An chinois du 6 février 2027 et la congestion des ports européens.",
+    "graphique": {
+      "titre": "MSC, Extrême-Orient → Tunisie, conteneur 40 pieds (USD)",
+      "points": [
+        {
+          "label": "Fin nov.",
+          "valeur": 7200
+        },
+        {
+          "label": "1er déc.",
+          "valeur": 8000
+        },
+        {
+          "label": "15 déc.",
+          "valeur": 9500
+        },
+        {
+          "label": "1er janv.",
+          "valeur": 10500
+        }
+      ]
+    },
+    "conseil": "Les tarifs MSC et CMA CGM annoncés au 1er janvier sont valables au plus tard jusqu’au 14 janvier : demandez une nouvelle cotation avant toute commande chargée après cette date.",
+    "sources": [
+      "msc-dec",
+      "msc-dec15",
+      "msc-janv",
+      "loadstar",
+      "wci-dec"
+    ]
+  },
+  "frets": [
+    {
+      "trajet": "Extrême-Orient → Tunisie",
+      "detail": "Chine, Taïwan et tous les ports d’Extrême-Orient",
+      "compagnie": "MSC",
+      "v20": 8000,
+      "v40": 10500,
+      "hausse": "+1 000 $ / 40’",
+      "pct": 10.5,
+      "date": "1er janvier",
+      "sources": [
+        "msc-janv"
+      ]
+    },
+    {
+      "trajet": "Asie → Afrique du Nord",
+      "detail": "Principaux ports asiatiques",
+      "compagnie": "CMA CGM",
+      "v20": 7700,
+      "v40": 10600,
+      "hausse": "+1 000 $ / 40’",
+      "pct": 10.4,
+      "date": "1er janvier",
+      "sources": [
+        "cma-asie"
+      ]
+    },
+    {
+      "trajet": "Inde (nord-ouest) → Afrique du Nord",
+      "detail": "Depuis le sud-est de l’Inde, Sri Lanka et Pakistan : 6 800 $",
+      "compagnie": "CMA CGM",
+      "v20": 6200,
+      "v40": 6200,
+      "hausse": "+500 $ / conteneur",
+      "pct": 8.8,
+      "date": "7 janvier",
+      "sources": [
+        "cma-inde"
+      ]
+    }
+  ],
+  "autres": [
+    {
+      "zone": "Pays du Golfe",
+      "etat": "hausse",
+      "texte": "Maersk facture 1 000 $ de plus par conteneur sur les navires qui passent le détroit d’Ormuz, où des navires ont encore été attaqués cette semaine.",
+      "sources": [
+        "maersk-golfe",
+        "ormuz"
+      ]
+    },
+    {
+      "zone": "Marché Chine–Italie",
+      "etat": "hausse",
+      "texte": "Shanghai–Gênes, repère pour la Méditerranée : 6 670 $ le 40 pieds, soit +15 % en une semaine (indice Drewry du 17 décembre).",
+      "sources": [
+        "wci"
+      ]
+    },
+    {
+      "zone": "Turquie",
+      "etat": "ligne",
+      "texte": "Pas de hausse publiée trouvée. Nouvelle escale à Bizerte : voir Compagnies.",
+      "sources": []
+    },
+    {
+      "zone": "Espagne, France, Italie",
+      "etat": "stable",
+      "texte": "Pas de hausse publiée trouvée vers la Tunisie, y compris à la CTN. Consultez-nous pour une cotation.",
+      "sources": []
+    },
+    {
+      "zone": "Afrique subsaharienne",
+      "etat": "stable",
+      "texte": "Pas de hausse publiée trouvée depuis ou vers la Tunisie.",
+      "sources": []
+    }
+  ],
+  "compagnies": [
+    {
+      "nom": "CTN, compagnie nationale",
+      "titre": "Le fret progresse de plus de 10 %",
+      "texte": "La Compagnie Tunisienne de Navigation prévoit 109 000 remorques transportées en 2026, contre 99 000 en 2025, et un chiffre d’affaires record de 860 millions de dinars.",
+      "sources": [
+        "ctn"
+      ]
+    },
+    {
+      "nom": "Medkon (Turquie)",
+      "titre": "Bizerte remplace Radès",
+      "texte": "Sa ligne Turquie–Afrique du Nord touche désormais Bizerte au lieu de Radès : Istanbul, Izmit, Aliaga, Bizerte, Alger. Un départ tous les 16 jours.",
+      "sources": [
+        "medkon"
+      ]
+    },
+    {
+      "nom": "Maersk et Hapag-Lloyd",
+      "titre": "Retour progressif par Suez",
+      "texte": "Trois services Asie–Europe supplémentaires repassent par la mer Rouge entre décembre et janvier. Le risque demeure : les Houthis ont de nouveau frappé un pétrolier cette semaine.",
+      "sources": [
+        "suez",
+        "ormuz"
+      ]
+    },
+    {
+      "nom": "MSC",
+      "titre": "Surcharge carburant à 311 $ par EVP",
+      "texte": "Elle s’ajoute au fret en janvier, contre 304 $ en décembre.",
+      "sources": [
+        "msc-janv"
+      ]
+    },
+    {
+      "nom": "Akkon Lines (Turquie)",
+      "titre": "Une ligne devenue hebdomadaire",
+      "texte": "Depuis octobre, trois navires relient la Turquie, la Libye et Sousse chaque semaine.",
+      "sources": [
+        "akkon"
+      ]
+    }
+  ],
+  "legislation": {
+    "intro": "Loi de finances 2027 (loi n° 2026-22 du 10 décembre 2026), publiée au JORT le 11 décembre. Elle s’applique au 1er janvier 2027.",
+    "mesures": [
+      {
+        "valeur": "10 %",
+        "texte": "Droits de douane sur les smartphones importés",
+        "sources": [
+          "lf-jort"
+        ]
+      },
+      {
+        "valeur": "10 %",
+        "texte": "Droits de douane sur les capteurs solaires",
+        "sources": [
+          "lf-jort"
+        ]
+      },
+      {
+        "valeur": "0 %",
+        "texte": "Droits de douane sur les terminaux de paiement électronique",
+        "sources": [
+          "lf-jort"
+        ]
+      }
+    ],
+    "note": "Une analyse du projet de loi signale aussi l’exonération des tracteurs routiers (8701) et un dispositif de régularisation des infractions douanières. À confirmer sur le texte du JORT.",
+    "note_sources": [
+      "lf-analyse"
+    ]
+  },
+  "ports": [
+    {
+      "titre": "Radès : deux nouvelles grues",
+      "texte": "La STAM a reçu le 18 novembre deux grues mobiles Konecranes, destinées à accélérer la manutention. Une troisième est prévue pour Sfax. Investissement total : environ 47 millions de dinars.",
+      "sources": [
+        "grues"
+      ]
+    }
+  ],
+  "sources": {
+    "msc-janv": {
+      "nom": "Container News, MSC janvier 2027",
+      "url": "https://container-news.com/msc-raises-far-east-freight-rates-to-europe-north-africa-and-black-sea-for-january/"
+    },
+    "msc-dec15": {
+      "nom": "Container News, MSC 15 décembre",
+      "url": "https://container-news.com/msc-raises-far-east-freight-rates-to-europe-north-africa-and-black-sea/"
+    },
+    "msc-dec": {
+      "nom": "Container News, MSC 1er décembre",
+      "url": "https://container-news.com/msc-raises-december-fak-rates-to-mediterranean-and-black-sea/"
+    },
+    "cma-asie": {
+      "nom": "Maritime Gateway, CMA CGM Asie",
+      "url": "https://www.maritimegateway.com/cma-cgm-asia-mediterranean-fak-rate-hike/"
+    },
+    "cma-inde": {
+      "nom": "Container News, CMA CGM Inde",
+      "url": "https://container-news.com/cma-cgm-revises-indian-subcontinent-freight-rates-to-europe-north-africa-and-latin-america/"
+    },
+    "wci": {
+      "nom": "Drewry, World Container Index",
+      "url": "https://www.drewry.co.uk/supply-chain-advisors/world-container-index-assessed-by-drewry"
+    },
+    "wci-dec": {
+      "nom": "Daily Cargo News, indice du 10 décembre",
+      "url": "https://www.thedcn.com.au/news/world-container-index-10-december-2026"
+    },
+    "loadstar": {
+      "nom": "FreightAPIs, hausses de janvier",
+      "url": "https://freightapis.dev/news/maersk-msc-and-cma-cgm-lead-ocean-carrier-rate-hikes-ahead-of-chinese-new-year"
+    },
+    "maersk-golfe": {
+      "nom": "Maersk, point Moyen-Orient du 23 décembre",
+      "url": "https://www.maersk.com/news/articles/2026/12/23/middle-east-operational-update-57"
+    },
+    "ormuz": {
+      "nom": "UANI, navigation au 22 décembre",
+      "url": "https://www.unitedagainstnucleariran.com/analysis/iran-shipping-update-december-22-2026"
+    },
+    "medkon": {
+      "nom": "Container News, Medkon",
+      "url": "https://container-news.com/medkon-switches-tunisian-port-call-on-tna-service/"
+    },
+    "akkon": {
+      "nom": "Container News, Akkon Lines",
+      "url": "https://container-news.com/akkon-lines-upgrades-tunisia-libya-service/"
+    },
+    "suez": {
+      "nom": "Shipping Arabia, retour par Suez",
+      "url": "https://shippingarabia.com/tag/red-sea/"
+    },
+    "lf-jort": {
+      "nom": "Madar, loi de finances au JORT",
+      "url": "https://fr.madar.mr/actualites/maghreb/tunisia-2027-finance-law-published-official-journal-deficit-14-6-billion-dinars-20261211"
+    },
+    "lf-analyse": {
+      "nom": "Luca Pacioli, analyse du projet",
+      "url": "https://lucapacioli.com.tn/fr/blog/loi-de-finances-2027-tunisie-analyse-fiscale"
+    },
+    "grues": {
+      "nom": "La Presse, grues de Radès",
+      "url": "https://www.lapresse.tn/2026/11/19/port-de-rades-la-stam-receptionne-deux-nouvelles-grues-konecranes-une-troisieme-attendue-a-sfax/"
+    },
+    "ctn": {
+      "nom": "allAfrica, bilan 2026 de la CTN",
+      "url": "https://fr.allafrica.com/stories/202612150398.html"
+    }
+  }
+}

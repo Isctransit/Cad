@@ -943,3 +943,10 @@ main > section { scroll-snap-stop: normal; }
   .film-n { width: 38px; height: 38px; font-size: 1rem; }
   .film-slide figcaption em { display: none; }
 }
+
+/* Menu principal : 8 entrées sur une seule ligne, menu burger en dessous de 1240px */
+nav.main-nav ul { gap: clamp(16px, 1.7vw, 26px); }
+nav.main-nav a { white-space: nowrap; }
+.nav-wrap { gap: 20px; }
+@media (max-width: 1239px) { nav.main-nav { display: none; } .burger { display: flex; } }
+@media (min-width: 1240px) { .burger { display: none; } .nav-cta { padding-inline: 20px; } }

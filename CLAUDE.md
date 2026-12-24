@@ -65,6 +65,14 @@ Claude le lit automatiquement au début de chaque session. Il doit être mis à 
   Pas rejoué au retour d'une page interne. Arrêt automatique après le 15 janvier 2027 (sa demande).
   Si on modifie le js/mp4, augmenter `?v=` (cache ~10 min). Pour la retirer : enlever la ligne `voeux.js` de `index.html`.
 
+- **Page « Breaking News Shipping Tunisie »** : `actualites.html`, générée par `python3 actus/generer.py [email.html]`
+  à partir de `actus/actualites.json` (ne jamais modifier `actualites.html` à la main). Lien dans les 2 menus de `index.html`.
+  Demande de l'utilisateur : une seule page, uniquement ce qui touche la Tunisie ; 1) coûts du fret classés de la plus forte
+  à la plus faible hausse (Extrême-Orient, Chine, Taïwan, Inde, Golfe, Espagne, France, Italie, Turquie, Afrique) ;
+  2) compagnies (**CTN en premier**, Maersk, MSC, CMA CGM, chinoises, turques) ; 3) législation ; ports. À chaque nouveauté,
+  l'ancien est effacé et réécrit. Chaque chiffre doit avoir une source réelle consultée ; sinon écrire « pas de hausse publiée trouvée ».
+  E-mail : **brouillon Gmail uniquement**, à mokhtar.reguigui@gmail.com d'abord ; il sélectionnera les clients ISC et confirme chaque envoi.
+
 ## Tâches en cours / à faire
 - Paiement par carte pour NGP — plan décidé (2026-11-19) :
   - L'utilisateur a un **compte marchand ClicToPay** (API register.do / getOrderStatusExtended.do ;
