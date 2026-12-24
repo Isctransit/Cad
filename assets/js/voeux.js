@@ -22,12 +22,7 @@
     .voeux-passer{top:calc(16px + env(safe-area-inset-top));right:16px}
     .voeux-son{bottom:calc(24px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);white-space:nowrap}
     .voeux.muet{cursor:pointer}
-    .voeux.muet .voeux-son{background:#e8cf8e;color:#0a0e1a;min-height:58px;border-radius:29px;padding:0 26px;font-size:17px;
-      bottom:calc(12vh + env(safe-area-inset-bottom));animation:voeux-pouls 1.3s ease-in-out infinite}
-    @keyframes voeux-pouls{50%{box-shadow:0 0 0 14px rgba(232,207,142,.22)}}
-    @media (prefers-reduced-motion:reduce){.voeux.muet .voeux-son{animation:none}}
-    @media (max-height:500px){.voeux.muet .voeux-son{bottom:12px;min-height:46px}}
-`;
+    .voeux [hidden]{display:none}`;
   document.head.appendChild(css);
 
   const box = document.createElement("div");
@@ -37,7 +32,7 @@
   box.setAttribute("aria-label", "Vœux 2027 de International Shipping Company");
   box.innerHTML = `
     <video muted autoplay playsinline webkit-playsinline preload="auto" poster="assets/video/bonne-annee-2027.jpg" src="assets/video/bonne-annee-2027.mp4?v=2"></video>
-    <button type="button" class="voeux-son">Couper le son</button>
+    <button type="button" class="voeux-son" hidden>Couper le son</button>
     <button type="button" class="voeux-passer">Entrer sur le site</button>`;
   document.body.prepend(box);
   const racine = document.documentElement;
@@ -77,7 +72,8 @@
 
   function etat() {
     box.classList.toggle("muet", video.muted);
-    son.textContent = video.muted ? "🔊 Touchez l'écran pour la musique" : "Couper le son";
+    // Aucun message quand la vidéo est muette (demande du client) ; toucher l'écran suffit.
+    son.hidden = video.muted;
   }
   // Vidéo refusée par le téléphone (ex. économie d'énergie iPhone) : la même
   // animation en image, que le navigateur anime toujours sans autorisation.
