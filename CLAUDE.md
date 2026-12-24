@@ -62,6 +62,8 @@ Claude le lit automatiquement au début de chaque session. Il doit être mis à 
   `assets/js/voeux.js` + `assets/video/bonne-annee-2027.mp4` (et .jpg). Essaie d'abord avec la
   musique ; si le navigateur bloque le son (règle iPhone/Android/Chrome), démarre muette et le premier toucher
   n'importe où relance avec la musique. Bouton « Entrer sur le site », se ferme seule à la fin ;
+  si même la vidéo muette est refusée (économie d'énergie iPhone), image animée `bonne-annee-2027.webp` à la place ;
+  l'utilisateur ne veut AUCUN bouton « Lire la vidéo » : lancement automatique obligatoire ;
   pas rejouée au retour d'une page interne. Arrêt automatique après le 15 janvier 2027
   (demande de l'utilisateur). Si on modifie le js/mp4, augmenter `?v=`. Pour la retirer : enlever la ligne `voeux.js` de `index.html`.
 
