@@ -102,6 +102,7 @@ page = f'''<!DOCTYPE html>
 '''
 (R / "actualites.html").write_text(page, encoding="utf-8")
 
+# Gmail retire les fonds de couleur des brouillons : texte toujours foncé, jamais blanc.
 # ---------- E-mail (styles en ligne, tableaux, sans image) ----------
 F = "font-family:Arial,Helvetica,sans-serif;"
 def h(t): return f'<h2 style="{F}font-size:18px;color:#15407a;margin:28px 0 10px;border-bottom:2px solid #b0832e;padding-bottom:6px;">{t}</h2>'
@@ -109,8 +110,8 @@ def p(t): return f'<p style="{F}font-size:15px;line-height:1.55;color:#26324a;ma
 td = f"{F}font-size:14px;color:#26324a;padding:10px 6px;border-bottom:1px solid #d9e3ef;vertical-align:top;"
 tf = "".join(f'<tr><td style="{td}"><b>{e(f["trajet"])}</b><br>{e(f["compagnie"])}, au {e(f["date"])}</td><td style="{td}text-align:right;white-space:nowrap;">{usd(f["v20"])}</td><td style="{td}text-align:right;white-space:nowrap;"><b>{usd(f["v40"])}</b></td><td style="{td}text-align:right;white-space:nowrap;color:#a3261f;"><b>{pct(f["pct"])}</b></td></tr>' for f in frets)
 th = f"{F}font-size:12px;color:#5a6780;padding:6px;text-align:right;"
-mail = f'''<div style="background:#e9f1f9;padding:20px 10px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:620px;margin:0 auto;background:#ffffff;">
-<tr><td style="background:#15407a;padding:20px 24px;"><div style="{F}font-size:21px;font-weight:bold;color:#ffffff;">Breaking News Shipping</div><div style="{F}font-size:14px;color:#dce8f5;margin-top:4px;">Tunisie, édition du {DATE}</div></td></tr>
+mail = f'''<div style="padding:12px 6px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:620px;margin:0 auto;border:1px solid #d9e3ef;">
+<tr><td style="padding:20px 24px;border-bottom:4px solid #b0832e;"><div style="{F}font-size:24px;font-weight:bold;color:#15407a;">Breaking News Shipping</div><div style="{F}font-size:14px;color:#5a6780;margin-top:4px;">Tunisie, édition du {DATE}</div></td></tr>
 <tr><td style="padding:24px;">
 {p("Bonjour,")}{p("Le fret vers la Tunisie bouge vite en ce moment. Voici l’essentiel pour préparer vos prochaines expéditions.") if not D.get("intro_mail") else p(e(D["intro_mail"]))}
 <h1 style="{F}font-size:22px;line-height:1.3;color:#15407a;margin:18px 0 10px;">{e(u["titre"])}</h1>{p(e(u["texte"]))}{p("<b>À retenir.</b> " + e(u["conseil"]))}
@@ -120,7 +121,7 @@ mail = f'''<div style="background:#e9f1f9;padding:20px 10px;"><table role="prese
 {h("Compagnies maritimes")}{"".join(p(f"<b>{e(c['nom'])} : {e(c['titre'][0].lower() + c['titre'][1:] if not c['titre'].startswith(('Bizerte', 'Radès', 'Tunis')) else c['titre'])}.</b> {e(c['texte'])}") for c in D["compagnies"])}
 {h("Législation douanière")}{p(e(L["intro"]))}{"".join(p(f"<b>{e(m['valeur'])}</b> : {e(m['texte'][0].lower() + m['texte'][1:])}") for m in L["mesures"])}
 {h("STAM")}{"".join(p(f"<b>{e(x['titre'])}.</b> {e(x['texte'])}") for x in D["stam"])}
-<p style="margin:26px 0 8px;"><a href="{URL}" style="{F}background:#b0832e;color:#ffffff;font-size:16px;font-weight:bold;text-decoration:none;padding:14px 24px;display:inline-block;">Lire la page complète et les sources</a></p>
+<p style="margin:26px 0 8px;"><a href="{URL}" style="{F}border:2px solid #b0832e;color:#15407a;font-size:16px;font-weight:bold;text-decoration:none;padding:14px 24px;display:inline-block;">Lire la page complète et les sources</a></p>
 {p("Pour une cotation à jour, il suffit de répondre à ce message.")}{p("Reguigui Mokhtar<br>International Shipping Company")}
 </td></tr><tr><td style="{F}font-size:12px;line-height:1.5;color:#5a6780;padding:16px 24px;border-top:1px solid #d9e3ef;">Tarifs publics donnés à titre indicatif, hors surcharges et frais locaux éventuels.<br>24 Rue Daghbagi, 1000 Tunis. Pour ne plus recevoir ces nouvelles, répondez « STOP ».</td></tr></table></div>'''
 if len(sys.argv) > 1:
