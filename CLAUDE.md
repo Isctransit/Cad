@@ -58,14 +58,12 @@ Claude le lit automatiquement au début de chaque session. Il doit être mis à 
   Vérifié par l'utilisateur sur iPhone : le clavier change bien (correctif validé).
 
 ### 2026-12-24
-- Vidéo de vœux 2027 (10 s) lancée en plein écran à l'ouverture de `index.html` :
-  `assets/js/voeux.js` + `assets/video/bonne-annee-2027.mp4` (et .jpg). Essaie d'abord avec la
-  musique ; si le navigateur bloque le son (règle iPhone/Android/Chrome), démarre muette et le premier toucher
-  n'importe où relance avec la musique. Bouton « Entrer sur le site », se ferme seule à la fin ;
-  si même la vidéo muette est refusée (économie d'énergie iPhone), image animée `bonne-annee-2027.webp` à la place ;
-  l'utilisateur ne veut AUCUN bouton « Lire la vidéo » ni message « Touchez l'écran pour la musique » : lancement automatique obligatoire ;
-  pas rejouée au retour d'une page interne. Arrêt automatique après le 15 janvier 2027
-  (demande de l'utilisateur). Si on modifie le js/mp4, augmenter `?v=`. Pour la retirer : enlever la ligne `voeux.js` de `index.html`.
+- Vœux 2027 à l'ouverture de `index.html` (`assets/js/voeux.js` + `assets/video/bonne-annee-2027.mp4`) :
+  page d'accueil avec logo ISC et bouton « Entrer » → vidéo plein écran (10 s) avec musique → site.
+  Choix final de l'utilisateur (« bouton entrée ») après essais du lancement automatique : iPhone/Android bloquent
+  le son avant un toucher. Il ne veut ni « Lire la vidéo » ni « Touchez l'écran pour la musique ».
+  Pas rejoué au retour d'une page interne. Arrêt automatique après le 15 janvier 2027 (sa demande).
+  Si on modifie le js/mp4, augmenter `?v=` (cache ~10 min). Pour la retirer : enlever la ligne `voeux.js` de `index.html`.
 
 ## Tâches en cours / à faire
 - Paiement par carte pour NGP — plan décidé (2026-11-19) :
