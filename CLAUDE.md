@@ -57,6 +57,12 @@ Claude le lit automatiquement au début de chaque session. Il doit être mis à 
   PR #6 créée et **fusionnée dans `main`** à la demande de l'utilisateur (commit b3ac568).
   Vérifié par l'utilisateur sur iPhone : le clavier change bien (correctif validé).
 
+### 2026-12-24
+- Vidéo de vœux 2027 (10 s) lancée en plein écran à l'ouverture de `index.html` :
+  `assets/js/voeux.js` + `assets/video/bonne-annee-2027.mp4` (et .jpg). Démarre sans son (règle des
+  navigateurs), boutons « Activer le son » / « Entrer sur le site », se ferme seule à la fin ;
+  pas rejouée au retour d'une page interne. Pour la retirer : enlever la ligne `voeux.js` de `index.html`.
+
 ## Tâches en cours / à faire
 - Paiement par carte pour NGP — plan décidé (2026-11-19) :
   - L'utilisateur a un **compte marchand ClicToPay** (API register.do / getOrderStatusExtended.do ;
