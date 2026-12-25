@@ -5,9 +5,13 @@
   "use strict";
   // Dernier jour d'affichage : 15 janvier 2027 inclus (heure de Tunis).
   if (Date.now() >= Date.parse("2027-01-16T00:00:00+01:00")) return;
-  // Ne pas rejouer quand le visiteur revient d'une autre page du site.
+  // Retour d'une autre page du site : ne pas rejouer si la vidéo a déjà été lancée dans cet
+  // onglet, ou si le lien vise une section (#contact). Une actualisation la réaffiche toujours.
   try {
-    if (document.referrer && new URL(document.referrer).host === location.host) return;
+    const nav = performance.getEntriesByType("navigation")[0];
+    const interne = document.referrer && new URL(document.referrer).host === location.host;
+    if (interne && !(nav && nav.type === "reload") &&
+        (location.hash || sessionStorage.getItem("voeux2027"))) return;
   } catch (e) {}
 
   const css = document.createElement("style");
@@ -79,6 +83,7 @@
   document.addEventListener("keydown", touche);
 
   entrer.addEventListener("click", () => {
+    try { sessionStorage.setItem("voeux2027", "1"); } catch (e) {}
     accueil.hidden = true;
     video.hidden = son.hidden = passer.hidden = false;
     // Vidéo illisible : ne jamais bloquer l'accès au site.

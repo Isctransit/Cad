@@ -62,7 +62,8 @@ Claude le lit automatiquement au début de chaque session. Il doit être mis à 
   page d'accueil avec logo ISC et bouton « Entrer » → vidéo plein écran (10 s) avec musique → site.
   Choix final de l'utilisateur (« bouton entrée ») après essais du lancement automatique : iPhone/Android bloquent
   le son avant un toucher. Il ne veut ni « Lire la vidéo » ni « Touchez l'écran pour la musique ».
-  Pas rejoué au retour d'une page interne. Arrêt automatique après le 15 janvier 2027 (sa demande).
+  Au retour d'une page interne : pas rejoué si déjà lancé dans l'onglet (sessionStorage `voeux2027`) ou lien `#section` ;
+  sinon réaffiché, et toujours réaffiché à l'actualisation (corrigé le 25/12 : disparaissait après « Flash News Shipping »). Arrêt automatique après le 15 janvier 2027 (sa demande).
   Si on modifie le js/mp4, augmenter `?v=` (cache ~10 min). Pour la retirer : enlever la ligne `voeux.js` de `index.html`.
 
 - **Page « Breaking News Shipping Tunisie »** : `actualites.html`, générée par `python3 actus/generer.py [email.html]`
