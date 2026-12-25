@@ -112,6 +112,12 @@ section { position: relative; }
   background: rgba(255, 255, 255, 0.03);
 }
 .btn-outline:hover { border-color: var(--cyan); color: var(--cyan-light); background: rgba(52, 211, 224, 0.08); }
+/* Bouton « Flash News Shipping » (accueil) */
+.btn-flash { display: flex; width: fit-content; margin-bottom: 28px; padding: 17px 30px; font-size: 1.1rem; font-weight: 700; background: #c4261d; color: #fff; box-shadow: 0 10px 30px rgba(196, 38, 29, 0.4); }
+.btn-flash:hover { background: #a81f17; transform: translateY(-2px); }
+.flash-point { width: 11px; height: 11px; border-radius: 50%; background: #fff; animation: flash-point 1.4s ease-in-out infinite; }
+@keyframes flash-point { 50% { opacity: 0.25; } }
+@media (prefers-reduced-motion: reduce) { .flash-point { animation: none; } }
 .btn-block { width: 100%; }
 .btn svg { width: 18px; height: 18px; }
 

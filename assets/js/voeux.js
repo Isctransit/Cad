@@ -24,6 +24,9 @@
     .voeux-accueil p{margin:0;font:700 clamp(21px,6vw,34px)/1.25 "Playfair Display",Georgia,serif;color:#fff}
     .voeux .voeux-entrer{min-height:62px;padding:0 54px;border-radius:31px;border:0;font-size:20px;color:#0a0e1a;
       background:linear-gradient(135deg,#e8cf8e,#c9a961);box-shadow:0 10px 30px rgba(201,169,97,.35)}
+    .voeux-flash{display:inline-flex;align-items:center;min-height:56px;padding:0 30px;border-radius:28px;text-decoration:none;
+      font:700 18px/1 Inter,system-ui,sans-serif;color:#fff;background:#c4261d;box-shadow:0 10px 30px rgba(196,38,29,.4)}
+    .voeux-flash:focus-visible{outline:3px solid #fff;outline-offset:4px}
     .voeux-passer{position:absolute;top:calc(16px + env(safe-area-inset-top));right:16px}
     .voeux-son{position:absolute;bottom:calc(24px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);white-space:nowrap}
     .voeux [hidden]{display:none}`;
@@ -42,6 +45,7 @@
       <img src="assets/img/logo-isc.jpg" alt="Logo ISC" />
       <p>International Shipping Company</p>
       <button type="button" class="voeux-entrer">Entrer</button>
+      <a class="voeux-flash" href="actualites.html">Flash News Shipping</a>
     </div>`;
   document.body.prepend(box);
   const racine = document.documentElement;
@@ -67,7 +71,7 @@
     if (e.key === "Escape") return fermer();
     if (e.key !== "Tab") return;
     // Garder le focus dans la fenêtre de vœux.
-    const b = [...box.querySelectorAll("button")].filter((x) => x.offsetParent !== null || x.getClientRects().length);
+    const b = [...box.querySelectorAll("button, a")].filter((x) => x.offsetParent !== null || x.getClientRects().length);
     const i = b.indexOf(document.activeElement);
     e.preventDefault();
     b[(i + (e.shiftKey ? -1 : 1) + b.length) % b.length].focus();

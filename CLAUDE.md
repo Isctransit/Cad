@@ -74,6 +74,12 @@ Claude le lit automatiquement au début de chaque session. Il doit être mis à 
   l'ancien est effacé et réécrit. Chaque chiffre doit avoir une source réelle consultée ; sinon écrire « pas de hausse publiée trouvée ».
   E-mail : **brouillon Gmail uniquement**, à mokhtar.reguigui@gmail.com d'abord ; il sélectionnera les clients ISC et confirme chaque envoi.
 
+### 2026-12-25
+- Bouton rouge **« Flash News Shipping »** → `actualites.html` (demande de l'utilisateur, « bien visible à la première page ») :
+  sur l'écran « Entrer » (`voeux.js`, sous le bouton) et en haut de l'accueil (`.btn-flash`, `index.html` + `style.css`),
+  pour rester visible après l'arrêt des vœux le 15 janvier 2027.
+- Passage automatique de la page actualités : OMMP inaccessible (autorisation WebFetch restée sans réponse), relevé du 24 conservé.
+
 ## Tâches en cours / à faire
 - Paiement par carte pour NGP — plan décidé (2026-11-19) :
   - L'utilisateur a un **compte marchand ClicToPay** (API register.do / getOrderStatusExtended.do ;
