@@ -43,8 +43,8 @@ dt{font-size:.85rem;color:var(--t2)}dd{margin:0;font-size:1.3rem;font-weight:600
 .qui{display:block;color:var(--gold2);font-size:.93rem;margin-bottom:3px}
 .deux{display:grid;gap:44px}
 .mesures{margin-top:14px}
-.mesures li{display:grid;grid-template-columns:74px 1fr;gap:12px;align-items:baseline;padding:11px 0;border-top:1px solid var(--line)}
-.mesures b{color:var(--gold2);font-size:1.25rem}
+.mesures li{display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:baseline;padding:11px 0;border-top:1px solid var(--line)}
+.mesures b{color:var(--gold2);font-size:1.1rem}
 .devis{display:grid;gap:20px}.devis h2{margin-bottom:6px}
 .devis a{justify-self:start;background:var(--gold2);color:#1a1305;font-weight:600;text-decoration:none;padding:15px 26px;border-radius:999px}
 .sources{border-bottom:0!important}

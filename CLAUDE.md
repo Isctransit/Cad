@@ -79,6 +79,9 @@ Claude le lit automatiquement au début de chaque session. Il doit être mis à 
   sur l'écran « Entrer » (`voeux.js`, sous le bouton) et en haut de l'accueil (`.btn-flash`, `index.html` + `style.css`),
   pour rester visible après l'arrêt des vœux le 15 janvier 2027.
 - Passage automatique de la page actualités : OMMP inaccessible (autorisation WebFetch restée sans réponse), relevé du 24 conservé.
+- Page actualités, législation : 3 infos vérifiées et publiées à la demande de l'utilisateur (« flash info ») : art. 43 (0 % intrants cuir,
+  cosmétiques, bois) et art. 83 (amnistie douanière) de la LF 2027, convention FTUSA/CNI/Douane du 23/12 (attestation d'assurance transport).
+  Sources : JORT n° 118 (PDF finances.gov.tn, non lisible par WebFetch ; texte lu sur jort.tn) et ftusanet.org. À conserver lors des passages automatiques.
 
 ## Tâches en cours / à faire
 - Paiement par carte pour NGP — plan décidé (2026-11-19) :

@@ -1,5 +1,5 @@
 {
-  "edition": "2026-12-24",
+  "edition": "2026-12-25",
   "une": {
     "titre": "Chine–Tunisie : le conteneur 40 pieds passe à 10 500 $ le 1er janvier",
     "texte": "MSC relève encore ses tarifs depuis l’Extrême-Orient vers la Tunisie : +1 000 $ par 40 pieds et +500 $ par 20 pieds. C’est la troisième hausse en un mois. En cause : la forte demande avant le Nouvel An chinois du 6 février 2027 et la congestion des ports européens.",
@@ -159,6 +159,22 @@
     "intro": "Loi de finances 2027 (loi n° 2026-22 du 10 décembre 2026), publiée au JORT le 11 décembre. Elle s’applique au 1er janvier 2027.",
     "mesures": [
       {
+        "valeur": "0 %",
+        "texte": "Droits de douane sur une liste d’intrants du cuir et de la chaussure, des parfums et cosmétiques, du bois et de l’ameublement (article 43). Seules les positions tarifaires listées sont concernées : vérifiez la position NGP avant de coter.",
+        "sources": [
+          "lf-pdf",
+          "lf-texte"
+        ]
+      },
+      {
+        "valeur": "Amnistie",
+        "texte": "Amendes douanières abandonnées si les droits et taxes sont payés, pour les infractions ayant fait l’objet d’un procès-verbal ou d’un jugement avant le 1er décembre 2026 (article 83). Sans droits ni taxes en jeu, l’amende est ramenée à 10 % de la valeur des marchandises saisies, 20 % si la saisie est fictive. Paiement intégral : demande avant le 1er novembre 2027, règlement avant le 1er janvier 2028. Échéancier trimestriel de 5 ans au plus : demande avant le 20 juin 2027, signature et première échéance avant le 1er juillet 2027.",
+        "sources": [
+          "lf-pdf",
+          "lf-texte"
+        ]
+      },
+      {
         "valeur": "10 %",
         "texte": "Droits de douane sur les smartphones importés",
         "sources": [
@@ -178,9 +194,16 @@
         "sources": [
           "lf-jort"
         ]
+      },
+      {
+        "valeur": "Assurance",
+        "texte": "L’attestation d’assurance transport sera vérifiée en ligne par la Douane, sans papier, grâce à une référence propre à chaque attestation. Convention signée le 23 décembre 2026 par la FTUSA, le CNI et la Direction générale des douanes. Date de démarrage non annoncée.",
+        "sources": [
+          "ftusa"
+        ]
       }
     ],
-    "note": "Une analyse du projet de loi signale aussi l’exonération des tracteurs routiers (8701) et un dispositif de régularisation des infractions douanières. À confirmer sur le texte du JORT.",
+    "note": "Une analyse du projet de loi signale aussi l’exonération des tracteurs routiers (8701). À confirmer sur le texte du JORT.",
     "note_sources": [
       "lf-analyse"
     ]
@@ -308,6 +331,18 @@
     "stam": {
       "nom": "La Presse, trafic et part de la STAM",
       "url": "https://www.lapresse.tn/2026/10/11/port-de-rades-trafic-portuaire-en-hausse-trois-nouvelles-grues-attendues-fin-2026/"
+    },
+    "lf-pdf": {
+      "nom": "Ministère des Finances, JORT n° 118 du 11 décembre 2026 (PDF, arabe)",
+      "url": "https://www.finances.gov.tn/sites/default/files/2026-12/LF2027_compressed.pdf"
+    },
+    "lf-texte": {
+      "nom": "jort.tn, texte de la loi n° 2026-22 (arabe)",
+      "url": "https://jort.tn/view/journal-officiel/ar/2026/118/loi-2026-22/"
+    },
+    "ftusa": {
+      "nom": "FTUSA, communiqué du 23 décembre 2026",
+      "url": "https://www.ftusanet.org/attestation-dassurance-transport-la-ftusa-la-douane-et-le-cni-signent-la-convention-dinteroperabilite-23-decembre-2026/"
     }
   },
   "stam": [

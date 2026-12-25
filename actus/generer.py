@@ -79,7 +79,7 @@ page = f'''<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="assets/css/actualites.css?v=3" />
+<link rel="stylesheet" href="assets/css/actualites.css?v=4" />
 </head>
 <body>
 <header><div class="wrap head"><a class="brand" href="index.html"><img src="assets/img/logo-isc.jpg" alt="" /><span>International Shipping Company</span></a><a class="retour" href="index.html">Retour au site</a></div></header>
